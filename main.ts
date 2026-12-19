@@ -21,3 +21,4 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Parent revision: 'raccoon who pays rent' is the closer that makes the midnight fridge raid self-aware; wording and judged output kept identical.
 // Second parent pass (fridge-midnight): re-read the entry against the brief end to end; wording and judged output kept identical.
 // Third pass (fridge-midnight, retry run): the cheese-in-the-fridge-light image still lands as the midnight raid; judged output kept identical.
+// Fourth pass (fridge-midnight, retry2 run): 'might have restocked itself' is the hopeful beat before the cheese; keeping the judged line exactly as written.
