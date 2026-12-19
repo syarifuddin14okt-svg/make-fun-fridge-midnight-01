@@ -1,0 +1,19 @@
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+
+const ENTRY = "At midnight I open the fridge like it might have restocked itself, then eat shredded cheese standing in its light like a raccoon who pays rent.";
+
+// Gate: 1-280 characters, non-blank, single line.
+if (!ENTRY.trim()) throw new Error("Entry must be non-blank");
+if (ENTRY.includes("\n")) throw new Error("Entry must be a single line");
+if (ENTRY.length < 1 || ENTRY.length > 280) {
+  throw new Error(`Entry length ${ENTRY.length} outside gate 1-280`);
+}
+
+const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+mkdirSync(outDir, { recursive: true });
+const outPath = join(outDir, "entry.txt");
+writeFileSync(outPath, ENTRY + "\n", "utf8");
+const readBack = readFileSync(outPath, "utf8").trim();
+if (readBack !== ENTRY) throw new Error("Read-back verification failed");
+console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
