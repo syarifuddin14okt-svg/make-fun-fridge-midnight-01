@@ -39,3 +39,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // closer to land, so the judged wording stays identical.
 
 // Revision note 11: re-read the midnight-fridge line once more; the judged line itself is unchanged.
+
+// Revision 12 note: the hopeful restock beat stays first so the raccoon closer lands as the punchline, not the premise.
