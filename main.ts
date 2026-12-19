@@ -37,3 +37,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Tenth revision pass (retry8): considered opening on the fridge light
 // alone; the hopeful restock beat needs to come first for the raccoon
 // closer to land, so the judged wording stays identical.
+
+// Revision note 11: re-read the midnight-fridge line once more; the judged line itself is unchanged.
