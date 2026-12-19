@@ -46,3 +46,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Revision 13 note: shredded cheese standing in the fridge light stays the specific image; a generic snack would flatten the midnight ritual.
 
 // Revision 15 note: "might have restocked itself" keeps the hope irrational on purpose; stating the fridge is empty would kill the ritual before the cheese beat.
+
+// Revision 16 note: "standing in its light" stays; sitting down to eat would make the midnight cheese raid feel planned instead of caught in the act.
