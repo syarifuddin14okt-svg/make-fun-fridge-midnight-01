@@ -19,3 +19,4 @@ const readBack = readFileSync(outPath, "utf8").trim();
 if (readBack !== ENTRY) throw new Error("Read-back verification failed");
 console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Parent revision: 'raccoon who pays rent' is the closer that makes the midnight fridge raid self-aware; wording and judged output kept identical.
+// Second parent pass (fridge-midnight): re-read the entry against the brief end to end; wording and judged output kept identical.
