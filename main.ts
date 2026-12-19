@@ -44,3 +44,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Revision 12 note: the hopeful restock beat stays first so the raccoon closer lands as the punchline, not the premise.
 
 // Revision 13 note: shredded cheese standing in the fridge light stays the specific image; a generic snack would flatten the midnight ritual.
+
+// Revision 15 note: "might have restocked itself" keeps the hope irrational on purpose; stating the fridge is empty would kill the ritual before the cheese beat.
