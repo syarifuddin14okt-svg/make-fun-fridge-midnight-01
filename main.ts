@@ -1,6 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Wording note: 'raccoon who pays rent' kept over a generic 'goblin' — rent makes the midnight fridge raid feel earned, not just feral.
 const ENTRY = "At midnight I open the fridge like it might have restocked itself, then eat shredded cheese standing in its light like a raccoon who pays rent.";
 
 // Gate: 1-280 characters, non-blank, single line.
